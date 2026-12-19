@@ -1,0 +1,8 @@
+requests
+pandas
+openpyxl
+python-docx
+matplotlib
+shapely
+jupyterlab
+docx2pdf

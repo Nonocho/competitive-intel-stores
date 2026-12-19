@@ -1,0 +1,40 @@
+city,country,street_name,area_name,admin_level,street_type,buffer_m,prime_rent_eur_m2,westfield_nearby
+Paris,France,Avenue des Champs-Élysées,Paris,8,mainstream,40,12519,"Westfield Forum des Halles, Westfield Les 4 Temps, Westfield CNIT, Westfield Parly 2, Westfield Vélizy 2, Westfield Rosny 2, Westfield Carré Sénart"
+Paris,France,Avenue Montaigne,Paris,8,luxury,,9941,"Westfield Forum des Halles, Westfield Les 4 Temps, Westfield CNIT, Westfield Parly 2, Westfield Vélizy 2, Westfield Rosny 2, Westfield Carré Sénart"
+Paris,France,Rue du Faubourg Saint-Honoré,Paris,8,luxury,,8469,"Westfield Forum des Halles, Westfield Les 4 Temps, Westfield CNIT, Westfield Parly 2, Westfield Vélizy 2, Westfield Rosny 2, Westfield Carré Sénart"
+Paris,France,Rue Saint-Honoré,Paris,8,luxury,,9941,"Westfield Forum des Halles, Westfield Les 4 Temps, Westfield CNIT, Westfield Parly 2, Westfield Vélizy 2, Westfield Rosny 2, Westfield Carré Sénart"
+Paris,France,Rue de la Paix;Place Vendôme,Paris,8,luxury,,8008,"Westfield Forum des Halles, Westfield Les 4 Temps, Westfield CNIT, Westfield Parly 2, Westfield Vélizy 2, Westfield Rosny 2, Westfield Carré Sénart"
+Paris,France,Boulevard Haussmann,Paris,8,mainstream,,,"Westfield Forum des Halles, Westfield Les 4 Temps, Westfield CNIT, Westfield Parly 2, Westfield Vélizy 2, Westfield Rosny 2, Westfield Carré Sénart"
+London,United Kingdom,New Bond Street;Old Bond Street,City of Westminster,,luxury,,20482,"Westfield London, Westfield Stratford City"
+London,United Kingdom,Oxford Street,City of Westminster,,mainstream,25,5586,"Westfield London, Westfield Stratford City"
+London,United Kingdom,Regent Street,City of Westminster,,mainstream,,5958,"Westfield London, Westfield Stratford City"
+London,United Kingdom,Sloane Street,Royal Borough of Kensington and Chelsea,,luxury,,6964,"Westfield London, Westfield Stratford City"
+Madrid,Spain,Calle de Serrano,Madrid,8,luxury,30,,"Westfield Parquesur, La Vaguada"
+Madrid,Spain,Calle de José Ortega y Gasset,Madrid,8,luxury,,,"Westfield Parquesur, La Vaguada"
+Madrid,Spain,Gran Vía,Madrid,8,mainstream,,,"Westfield Parquesur, La Vaguada"
+Madrid,Spain,Calle Preciados,Madrid,8,mainstream,,,"Westfield Parquesur, La Vaguada"
+Barcelona,Spain,Passeig de Gràcia,Barcelona,8,luxury,20,3420,"Westfield La Maquinista, Westfield Glòries, Splau"
+Barcelona,Spain,Avinguda del Portal de l'Àngel,Barcelona,8,mainstream,,,"Westfield La Maquinista, Westfield Glòries, Splau"
+Milan,Italy,Via Monte Napoleone,Milano,8,luxury,,20000,
+Milan,Italy,Corso Vittorio Emanuele Secondo,Milano,8,mainstream,,7500,
+Rome,Italy,Via dei Condotti,Roma,8,luxury,,16000,
+Lyon,France,Rue de la République,Lyon,8,mainstream,,,"Westfield La Part-Dieu, Confluence"
+Lille,France,Rue Neuve,Lille,8,mainstream,,,Westfield Euralille
+Hamburg,Germany,Neuer Wall,Hamburg,,luxury,,,Westfield Hamburg-Überseequartier
+Hamburg,Germany,Mönckebergstraße;Spitalerstraße,Hamburg,,mainstream,,,Westfield Hamburg-Überseequartier
+Munich,Germany,Kaufingerstraße;Neuhauser Straße,München,,mainstream,,3840,
+Berlin,Germany,Kurfürstendamm;Tauentzienstraße,Berlin,,mainstream,,,
+Zurich,Switzerland,Bahnhofstrasse,Zürich,8,luxury,,9644,
+Vienna,Austria,Kohlmarkt;Graben,Wien,,luxury,,5520,"Westfield Shopping City Süd, Westfield Donau Zentrum"
+Vienna,Austria,Kärntner Straße,Wien,,mainstream,,,"Westfield Shopping City Süd, Westfield Donau Zentrum"
+Vienna,Austria,Mariahilfer Straße,Wien,,mainstream,,,"Westfield Shopping City Süd, Westfield Donau Zentrum"
+Prague,Czech Republic,Pařížská,Praha,,luxury,,2820,"Westfield Chodov, Westfield Černý Most, Metropole Zličín"
+Prague,Czech Republic,Na Příkopě,Praha,,mainstream,,,"Westfield Chodov, Westfield Černý Most, Metropole Zličín"
+Warsaw,Poland,Nowy Świat,Warszawa,,mainstream,,,"Westfield Arkadia, Westfield Mokotów, Złote Tarasy"
+Stockholm,Sweden,Biblioteksgatan,Stockholms kommun,,luxury,,,"Westfield Mall of Scandinavia, Westfield Täby Centrum"
+Stockholm,Sweden,Drottninggatan,Stockholms kommun,,mainstream,,,"Westfield Mall of Scandinavia, Westfield Täby Centrum"
+Copenhagen,Denmark,Østergade;Amagertorv;Vimmelskaftet;Nygade;Frederiksberggade,Københavns Kommune,,mainstream,,,Fisketorvet
+Amsterdam,Netherlands,Pieter Cornelisz. Hooftstraat,Amsterdam,8,luxury,,2800,"Stadshart Amstelveen, Westfield Mall of the Netherlands (The Hague area)"
+Amsterdam,Netherlands,Kalverstraat,Amsterdam,8,mainstream,,,"Stadshart Amstelveen, Westfield Mall of the Netherlands (The Hague area)"
+Brussels,Belgium,Rue Neuve - Nieuwstraat,Bruxelles - Brussel,8,mainstream,,,
+Edinburgh,United Kingdom,Princes Street,City of Edinburgh,,mainstream,,,Westfield St James Quarter

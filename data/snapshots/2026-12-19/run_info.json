@@ -1,0 +1,13 @@
+{
+  "run_date": "2026-12-19",
+  "history_date": "2025-12-01",
+  "streets": 39,
+  "streets_ok": 39,
+  "streets_failed": [],
+  "stores": 4134,
+  "changes": 582,
+  "search_radius_m": 50,
+  "store_tags": [
+    "[\"shop\"]"
+  ]
+}
